@@ -1,8 +1,8 @@
 [[Home]]
   * **mods/**
     * **CORE/**
-      * [flowlib/init.lua](調査-mods-CORE-flowlib-init.lua)
-      * [mcl_damage/init.lua](調査-mods-CORE-mcl_damage-init.lua)
+      * [flowlib/init.lua](%E8%AA%BF%E6%9F%BB-mods-CORE-flowlib-init.lua)
+      * [mcl_damage/init.lua](%E8%AA%BF%E6%9F%BB-mods-CORE-mcl_damage-init.lua)
       * [mcl_explosions/init.lua](%E8%AA%BF%E6%9F%BB-mods-CORE-mcl_explosions-init.lua)
       * [mcl_liquids/init.lua](%E8%AA%BF%E6%9F%BB-mods-CORE-mcl_liquids-init.lua)
       * [mcl_util/compat.lua](%E8%AA%BF%E6%9F%BB-mods-CORE-mcl_util-compat.lua)
@@ -22,5 +22,7 @@
       * [mcl_burning/init.lua](%E8%AA%BF%E6%9F%BB-mods-ENTITIES-mcl_burning-init.lua)
       * [mcl_mobs/api.lua](%E8%AA%BF%E6%9F%BB-mods-ENTITIES-mcl_mobs-api.lua)
       * [mcl_mobs/init.lua](%E8%AA%BF%E6%9F%BB-mods-ENTITIES-mcl_mobs-init.lua)
+      * [mcl_mobs/movement.lua](%E8%AA%BF%E6%9F%BB-mods-ENTITIES-mcl_mobs-movement.lua)
+      * [mcl_mobs/pathfinder.lua](%E8%AA%BF%E6%9F%BB-mods-ENTITIES-mcl_mobs-pathfinder.lua)
       * []()
       * []()
