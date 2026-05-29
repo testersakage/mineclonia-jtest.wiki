@@ -1,6 +1,6 @@
   * mods/
     * CORE/
-      * [flowlib/init.lua](調査-mods/CORE/flowlib/init.lua)
+      * [flowlib/init.lua](調査-mods-CORE-flowlib-init.lua)
       * [mcl_damage/init.lua](調査-mods-CORE-mcl_damage-init.lua)
       * [mcl_explosions/init.lua](%E8%AA%BF%E6%9F%BB-mods-CORE-mcl_explosions-init.lua)
       * [mcl_liquids/init.lua](%E8%AA%BF%E6%9F%BB-mods-CORE-mcl_liquids-init.lua)
