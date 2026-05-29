@@ -1,6 +1,6 @@
 [[Home]]
-  * mods/
-    * CORE/
+  * **mods/**
+    * **CORE/**
       * [flowlib/init.lua](調査-mods-CORE-flowlib-init.lua)
       * [mcl_damage/init.lua](調査-mods-CORE-mcl_damage-init.lua)
       * [mcl_explosions/init.lua](%E8%AA%BF%E6%9F%BB-mods-CORE-mcl_explosions-init.lua)
@@ -17,7 +17,7 @@
       * [mcl_util/table.lua](%E8%AA%BF%E6%9F%BB-mods-CORE-mcl_util-table.lua)
       * [mcl_worlds/init.lua](%E8%AA%BF%E6%9F%BB-mods-CORE-mcl_util-init.lua)
       * [tga_encoder/init.lua](%E8%AA%BF%E6%9F%BB-mods-CORE-tga_encoder-init.lua)
-    * ENTITIES/
+    * **ENTITIES/**
       * [mcl_burning/api.lua](%E8%AA%BF%E6%9F%BB-mods-ENTITIES-mcl_burning-api.lua)
       * [mcl_burning/init.lua](%E8%AA%BF%E6%9F%BB-mods-ENTITIES-mcl_burning-init.lua)
       * [mcl_mobs/api.lua](%E8%AA%BF%E6%9F%BB-mods-ENTITIES-mcl_mobs-api.lua)
