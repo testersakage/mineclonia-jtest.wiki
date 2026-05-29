@@ -26,3 +26,5 @@
       * [mcl_mobs/pathfinder.lua](%E8%AA%BF%E6%9F%BB-mods-ENTITIES-mcl_mobs-pathfinder.lua)
       * []()
       * []()
+
+[[Luanti標準の4大数理API]]
