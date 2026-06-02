@@ -15,7 +15,7 @@
       * [mcl_util/ringbuffer.lua](%E8%AA%BF%E6%9F%BB-mods-CORE-mcl_util-ringbuffer.lua)
       * [mcl_util/shape.lua](%E8%AA%BF%E6%9F%BB-mods-CORE-mcl_util-shape.lua)
       * [mcl_util/table.lua](%E8%AA%BF%E6%9F%BB-mods-CORE-mcl_util-table.lua)
-      * [mcl_worlds/init.lua](%E8%AA%BF%E6%9F%BB-mods-CORE-mcl_util-init.lua)
+      * [mcl_worlds/init.lua](%E8%AA%BF%E6%9F%BB-mods-CORE-mcl_worlds-init.lua)
       * [tga_encoder/init.lua](%E8%AA%BF%E6%9F%BB-mods-CORE-tga_encoder-init.lua)
     * **ENTITIES/**
       * [mcl_burning/api.lua](%E8%AA%BF%E6%9F%BB-mods-ENTITIES-mcl_burning-api.lua)
